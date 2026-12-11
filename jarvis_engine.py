@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 from google import genai
 from google.genai import types
 
-MODEL_ID = "gemini-2.5-flash"
+MODEL_ID = "gemini-3.5-flash-lite"
 
 DATA_FILE = "data/tools.json"
 SHORTS_FILE = "data/shorts_queue.json"
